@@ -1,0 +1,10 @@
+# Synthetic ISO-TP decoder case. Payload ends at the last tested byte.
+command_id: DA60.60.227028|f=2020
+test_cases:
+- expected_values:
+    HONDAE_AAT_RAW: 65518
+  response: |-
+    18DAF1601015627028A5A5A5
+    18DAF16021A5A5A5A5A5A5A5
+    18DAF16022A5A5A5A5A5A5FF
+    18DAF16023EE000000000000
